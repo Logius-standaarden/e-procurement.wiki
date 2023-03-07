@@ -1,4 +1,4 @@
-# Welkom op de wiki van Logius e-procurement!
+# Welkom op de GitHub-wiki van Logius e-procurement!
 
 [Logius e-procurement](https://logius.nl/domeinen/gegevensuitwisseling/e-procurement), beheert (kort gezegd) de standaarden in het domein van elektronisch zakendoen met de Nederlandse overheid. Een uitgebreide beschrijving valt te lezen op de pagina [Wat is e-procurement?](https://logius.nl/domeinen/gegevensuitwisseling/e-procurement/wat-is-het).
 
