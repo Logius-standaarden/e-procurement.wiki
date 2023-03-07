@@ -1,4 +1,4 @@
-# Context
+:warning: _Onderhanden werk_ :warning:
 
 # GitHub branches model
 Onderstaand diagram toont het principe hoe we de branches beheren om tot een nieuwe publicatie te komen.
@@ -48,5 +48,3 @@ gitGraph
   checkout ontwikkelaar-a
   commit id: "D-1"
 ```
-
-_uitleg volgt nog_
