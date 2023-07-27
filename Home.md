@@ -13,12 +13,12 @@ Deze wiki biedt inzicht in (hopelijk eenvoudige) processen en procedures om succ
 ## Beheerde repositories
 
 De beschreven processen en procedures hebben betrekking op de volgende repositories:
-* [Handreiking basisfacctuur Rijk](/Logius-standaarden/ep-basisfactuur-rijk)
-* [Handreiking basisorder Rijk](/Logius-standaarden/ep-basisorder-rijk)
-* [Logius e-procurement algemeen](/Logius-standaarden/ep-algemeen)
+* [Handreiking basisfacctuur Rijk](/Logius-standaarden/basisfactuur-rijk)
+* [Handreiking basisorder Rijk](/Logius-standaarden/basisorder-rijk)
+* [Logius e-procurement algemeen](/Logius-standaarden/e-procurement)
 
 ## Nota bene
 
-Aangezien deze wiki in GitHub gemaakt is nodigen we geïnteresseerden van harte uit om hieraan mee te werken. Zie hiervoor deze pagina: [Meehelpen aan de publieke wiki van e-procurement](https://github.com/Logius-standaarden/ep-algemeen/wiki/Over-deze-wiki#meehelpen).
+Aangezien deze wiki in GitHub gemaakt is nodigen we geïnteresseerden van harte uit om hieraan mee te werken. Zie hiervoor deze pagina: [Meehelpen aan de publieke wiki van e-procurement](https://github.com/Logius-standaarden/e-procurement/wiki/Over-deze-wiki#meehelpen).
 
 
